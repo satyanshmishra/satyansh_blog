@@ -82,6 +82,7 @@ button,input,select,textarea{font-family:var(--lm)}
 .chalk-underline path{fill:none;stroke:var(--pink);stroke-width:5;stroke-linecap:round;stroke-dasharray:540;stroke-dashoffset:0}
 .hero-role{font-style:italic;font-size:clamp(1.4rem,2.4vw,2rem);color:var(--amber);margin:0 0 .7em;min-height:1.6em}
 .hero-role .caret{display:inline-block;width:2px;height:1em;background:var(--amber);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@media (max-width:560px){.hero-role{min-height:3.25em}}
 @keyframes blink{50%{opacity:0}}
 .hero-lede{font-size:clamp(1.2rem,1.7vw,1.4rem);line-height:1.5;max-width:47ch}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.5em}

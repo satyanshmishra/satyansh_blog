@@ -53,7 +53,7 @@
 
   /* ---------- hero: typed roles ---------- */
   var roleEl = document.getElementById("role");
-  var roles = ["Mathematics teacher", "Data scientist", "Computer-vision researcher", "Builder of classroom tools"];
+  var roles = ["Advanced mathematics and science teacher", "Data scientist", "Computer-vision researcher", "Builder of classroom tools"];
   if (roleEl && !reduce) {
     var ri = 0, ci = roles[0].length, dir = -1, wait = 60;
     (function type() {
